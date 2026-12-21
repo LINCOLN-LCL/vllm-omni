@@ -1,0 +1,35 @@
+[
+  {
+    "idx": 0,
+    "text": "He drinks coffee every morning.",
+    "audio": true,
+    "samples": 59392,
+    "frames": 58.0,
+    "audio_s": 2.693514739229025,
+    "wall_s": 9.854546980932355,
+    "rtf": 3.658620031815033,
+    "peak": 0.3956584632396698
+  },
+  {
+    "idx": 1,
+    "text": "Machine learning is interesting.",
+    "audio": true,
+    "samples": 45056,
+    "frames": 44.0,
+    "audio_s": 2.043356009070295,
+    "wall_s": 3.3631655969657004,
+    "rtf": 1.645902907783507,
+    "peak": 0.33389759063720703
+  },
+  {
+    "idx": 2,
+    "text": "The quick brown fox jumps over the lazy dog near the river bank every single autumn evening.",
+    "audio": true,
+    "samples": 122880,
+    "frames": 120.0,
+    "audio_s": 5.572789115646258,
+    "wall_s": 5.62858536792919,
+    "rtf": 1.0100122669501843,
+    "peak": 0.8337084054946899
+  }
+]
